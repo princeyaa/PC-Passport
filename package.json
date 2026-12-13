@@ -1,0 +1,31 @@
+{
+  "name": "pc-passport",
+  "productName": "PC Passport",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Offline hardware checks and shareable inspection reports for second-hand computers",
+  "main": "src/main.cjs",
+  "author": "Amadou Ongoïba",
+  "repository": "github:princeyaa/PC-Passport",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test tests/*.test.js",
+    "smoke": "electron . --smoke-test",
+    "package": "node scripts/package.js",
+    "prepackage": "node scripts/assets.js",
+    "presmoke": "node scripts/assets.js",
+    "prestart": "node scripts/assets.js"
+  },
+  "dependencies": {
+    "systeminformation": "6.0.2"
+  },
+  "devDependencies": {
+    "@electron/packager": "20.3.1",
+    "@fontsource-variable/inter": "5.3.2",
+    "@fontsource-variable/manrope": "5.3.2",
+    "electron": "45.7.0",
+    "lucide-static": "1.91.0"
+  }
+}

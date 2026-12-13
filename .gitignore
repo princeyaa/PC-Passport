@@ -1,0 +1,10 @@
+node_modules/
+dist/
+build/
+.local/
+*.log
+.DS_Store
+Thumbs.db
+.env*
+
+src/ui/assets/
